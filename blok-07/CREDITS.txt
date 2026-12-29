@@ -17,6 +17,9 @@ BVH conversion by Bruce Hahne · https://github.com/una-dinosauria/cmu-mocap
 Environment materials
 Generated in ImageGen and processed for this game.
 
+Original score
+四十七份面包 · Created for БЛОК 07 with OpenAI Sound.
+
 Three.js
 The MIT License
 
