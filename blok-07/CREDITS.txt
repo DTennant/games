@@ -18,7 +18,8 @@ Environment materials
 Generated in ImageGen and processed for this game.
 
 Original score
-四十七份面包 · Created for БЛОК 07 with OpenAI Sound.
+四十七份面包 · 栈桥早市 · 北星号破云 · 井壁之后
+Created for БЛОК 07 with OpenAI Sound.
 
 Three.js
 The MIT License
