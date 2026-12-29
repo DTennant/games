@@ -22,6 +22,10 @@ header a:hover,.secondary:hover{color:#ffcb96}
 article{background:#1a2022;isolation:isolate;position:relative;display:flex;align-items:center;min-height:clamp(490px,68vh,725px);overflow:hidden;border:1px solid #ffffff20;margin-bottom:22px}
 article:after,article img{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 article img{object-fit:cover;object-position:50% 56%}
+.millennium img{object-position:72% 50%}
+.millennium .copy{text-shadow:0 2px 8px #060b10}
+.millennium .actions{text-shadow:none}
+.millennium h2{font-family:"Songti SC","STSong","SimSun","Noto Serif SC",serif;font-weight:600;white-space:nowrap}
 article:after{content:"";background:linear-gradient(90deg,#0b0f12f5,#0b0f12b5 29%,transparent 53%),linear-gradient(0deg,#080b0f55,transparent 60%)}
 .copy{padding:4.5% 5.5%;width:48%}
 .eyebrow{gap:14px;color:#f6c18b;font:600 14px/1.4 Consolas,monospace;letter-spacing:.22em}
@@ -53,6 +57,17 @@ p{font-size:14px;margin-bottom:22px}
 <h1><svg viewBox="0 0 36 32" fill="currentColor" aria-hidden="true"><path d="M0 11 10 6v21L0 32zm13-5 10-5v26l-10 5zm13 10 10-5v16l-10 5z"/></svg>游戏库</h1>
 <a href="https://github.com/DTennant/games" aria-label="DTennant 的 GitHub 游戏仓库">DTennant / games <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12 12 2M3 2h9v9"/></svg></a>
 </header>
+<article class="millennium">
+<img src="./millennium/cover.webp" alt="陈安俯瞰冬日暮色中的城市" width="1672" height="941" fetchpriority="high">
+<div class="copy">
+<div class="eyebrow">A THOUSAND YEARS</div>
+<h2>一千年</h2>
+<p>3031 年冬天，1005 岁的林远去世了。结案报告只差你一个签名。五年前，他在诊所坐了四个小时，为什么最后没签字？</p>
+<div class="actions">
+<a class="primary" href="./millennium/"><svg width="13" height="15" viewBox="0 0 13 15" aria-hidden="true"><path d="M1 1 12 7.5 1 14Z" fill="currentColor"/></svg>开始调查</a>
+</div>
+</div>
+</article>
 <article>
 <img src="./blok-07/cover.jpg" alt="背着飞行器的幸存者穿行在飘雪的巨型楼群间" width="1600" height="900">
 <div class="copy">
@@ -65,7 +80,7 @@ p{font-size:14px;margin-bottom:22px}
 </div>
 </div>
 </article>
-<footer><span>开放世界 · 单人探索</span><span>键鼠操作　/　WebGL 2</span></footer>
+<footer><span>单人游戏 · 2 款</span><span>键鼠操作　/　WebGL 2</span></footer>
 </main>
 </body>
 </html>
