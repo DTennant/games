@@ -189,12 +189,15 @@ details nav{max-height:calc(100vh - var(--bar) - 12px);max-height:calc(100dvh - 
 .manuscript h3{font-size:1.32em}.other-edition{font-size:13px}.manuscript a.paper-url{font-size:12px}
 }
 @media print{.archive details:not([open]){display:none}.other-edition,.archive summary::after{display:none}tr,.words{break-inside:avoid}}
+.topnav .studio{display:inline-flex;align-items:center;gap:7px}
+@media(max-width:550px){.brand small{display:none}.topnav{gap:11px}.topnav .link{padding-left:10px}.topnav .studio{gap:4px}}
+@media(max-width:370px){.topnav .studio svg,.topnav .link svg,.endnote svg{display:none}.topnav{gap:8px}.topnav .link{padding-left:7px}.endnote{font-size:12px;gap:10px}}
 </style>
 </head>
 <body id="top">
 <header class="top">
 <a class="brand" href="#top" aria-label="巨柱，返回封面"><svg viewBox="0 0 45 40" aria-hidden="true"><path fill="currentColor" d="M22 0 0 38h7L22 12l10 17h7z"/><path fill="#202e2e" d="M22 19 11 38h12l3-5h-5l2-4 6 10h8l-2-4h10l-3-5H29z"/></svg>巨柱<small lang="ru">БЛОК 07</small></a>
-<div class="topnav"><small>世界设定集</small>
+<div class="topnav"><small>世界设定集</small><a class="studio" href="./studio.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l4 4M4 20l5-1L21 7l-4-4L5 15z"/></svg>剧本工坊</a>
 <details><summary><svg width="15" height="14" viewBox="0 0 15 14" aria-hidden="true"><path stroke="currentColor" stroke-width="1.65" d="M0 2h15M0 7h15M0 12h11"/></svg>目录</summary>
 <nav aria-label="章节跳转"><a href="#construction"><b>01</b>垂直国土计划</a>
 <a href="#history"><b>02</b>巨构是怎样建成的</a>
@@ -1059,7 +1062,7 @@ details nav{max-height:calc(100vh - var(--bar) - 12px);max-height:calc(100dvh - 
 </div>
 <div class="other-edition"><a href="#revision">↑　本稿开头</a><a href="#draft">回看初稿　→</a></div></details>
 </aside>
-<div class="endnote"><a href="#top">↑　返回封面</a><a class="link" href="./index.html">进入游戏 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4H5m11 0v11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
+<div class="endnote"><a href="#top">↑　返回封面</a><a href="./studio.html">剧本工坊 ↗</a><a class="link" href="./index.html">进入游戏 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4H5m11 0v11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
 </article>
 </div>
 </main>
