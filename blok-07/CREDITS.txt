@@ -8,6 +8,13 @@ https://mint.gg/free-3d-models/woman-in-winter-coat
 https://mint.gg/free-3d-models/soldier-in-gas-mask
 The game uses modified meshes, new skeletons, weights and clothing colours.
 
+Russian dialogue · Piper ru_RU medium
+Denis and Dmitri · OHF-Voice datasets · CC0 · https://github.com/OHF-Voice/voice-datasets
+Natasha · SOVA TTS · http://dataset.sova.ai/SOVA-TTS/natasha · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU
+Original scripted speech synthesized locally, timed, equalized and encoded in Opus. No voice models distributed.
+Face mesh, expression units and skin textures · MakeHuman community · CC0 · https://github.com/makehumancommunity/makehuman
+
 Motion capture
 The data used in this project was obtained from mocap.cs.cmu.edu.
 The database was created with funding from NSF EIA-0196217.
@@ -15,16 +22,27 @@ CMU Graphics Lab · https://mocap.cs.cmu.edu/
 BVH conversion by Bruce Hahne · https://github.com/una-dinosauria/cmu-mocap
 
 Environment materials
-Generated in ImageGen and processed for this game.
+Poly Haven · CC0 1.0 · https://polyhaven.com/license
+Concrete Wall 007 · Charlotte Baglioni, Dario Barresi, Rico Cilliers
+https://polyhaven.com/a/concrete_wall_007
+Rusty Metal Sheet · Amal Kumar
+https://polyhaven.com/a/rusty_metal_sheet
+Weathered Brown Planks · Dimitrios Savva, Rico Cilliers
+https://polyhaven.com/a/weathered_brown_planks
+Concrete Floor Damaged 01 · Rob Tuytel
+https://polyhaven.com/a/concrete_floor_damaged_01
+Adapted for the game's painted surfaces and combined with original ImageGen weathering.
+Maps unpacked with fflate (MIT) · https://github.com/101arrowz/fflate
 
 Original score
 四十七份面包 · 栈桥早市 · 北星号破云 · 井壁之后
 Created for БЛОК 07 with OpenAI Sound.
 
-Three.js
+Three.js and fflate
 The MIT License
 
 Copyright © 2010-2026 three.js authors
+Copyright (c) 2026 Arjun Barrett (fflate)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
